@@ -1,0 +1,12 @@
+# Large local datasets
+character_dataset/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local tool artifacts
+.codex
